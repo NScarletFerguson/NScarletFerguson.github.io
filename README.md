@@ -11,13 +11,18 @@ Work In Progress Demo Level
   Your browser does not support the video tag.
 </video>
 
-##
+---
 
 ### Realm of the Divine Beasts
-Realm of the Divine Beasts(RotDB) is an expansive alternate ruleset to Dungeons & Dragons 5th Edition. It combines 5e, 3.5, and my own worldbuilding and takes on various mechanics. It is still a work in progress but the Handbook displayed here does provide a fully playable Tabletop Role-Playing Game (TTRPG).
+Realm of the Divine Beasts(RotDB) is an expansive alternate ruleset to Dungeons & Dragons 5th Edition. It combines 5e, 3.5, and my own worldbuilding and takes on various mechanics. It is still a work in progress but the Handbook and Character Sheet displayed here does provide a fully playable Tabletop Role-Playing Game (TTRPG).
+
+<embed src="{{ site.baseurl }}/assets/docs/RotDB_Playable_Alpha_V0.5.2.pdf" width="100%" height="600px" type="application/pdf" />
+
+And this is a makeshift Character Sheet I made from combining the official 3.5e and 5e Character Sheet
+
 <embed src="{{ site.baseurl }}/assets/docs/RotDBCharacterSheetV2.pdf" width="100%" height="600px" type="application/pdf" />
 
-##
+---
 
 ### Summer Phone Blues
 A self-produced and self-published album of music I’ve composed from high school through college. Combining various different genres from classical to electronic.
