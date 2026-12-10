@@ -8,7 +8,7 @@
 
 <details>
   <summary><h3>Realm of the Divine Beasts</h3></summary>
-  Realm of the Divine Beasts is an expansive alternate ruleset to Dungeons & Dragons 5th Edition. It combines 5e, 3.5, and my own worldbuilding and takes on various mechanics. It is still a work in progress but the Handbook displayed here does provide a fully playable Tabletop Role-Playing Game (TTRPG).
+  Realm of the Divine Beasts(RotDB) is an expansive alternate ruleset to Dungeons & Dragons 5th Edition. It combines 5e, 3.5, and my own worldbuilding and takes on various mechanics. It is still a work in progress but the Handbook displayed here does provide a fully playable Tabletop Role-Playing Game (TTRPG).
   <embed src="{{ site.baseurl }}/assets/docs/RotDB_Playable_Alpha_V0.5.2.pdf" width="100%" height="600px" type="application/pdf" />
 </details>
 
