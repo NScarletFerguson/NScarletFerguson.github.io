@@ -39,6 +39,10 @@
 	<img src="assets/images/IMG_6707.jpg" alt="Art" width="200">
 	<img src="assets/images/IMG_6750.jpg" alt="Art" width="200">
 	<img src="assets/images/IMG_0161.jpg" alt="Art" width="200">
+	<img src="assets/images/IMG_1749.jpg" alt="Art" width="200">
+	<img src="assets/images/IMG_1748.jpg" alt="Art" width="200">
+	<img src="assets/images/IMG_5539.jpg" alt="Art" width="200">
+	<img src="assets/images/IMG_1140.jpg" alt="Art" width="200">
 
 </details>
 
