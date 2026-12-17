@@ -64,8 +64,8 @@ And this is a makeshift Character Sheet I made from combining the official 3.5e 
 ---
 ### Artwork and Comics
 
-<img src="assets/images/IMG_7479.jpg" alt="Art" width="200">
-	<img src="assets/images/58494463896__30B69745-0F43-4845-8BA1-F2D62D971C37.JPG" alt="Art" width="200">
+<img src="assets/images/IMG_7479.jpg" alt="Art" width="300">
+	<img src="assets/images/58494463896__30B69745-0F43-4845-8BA1-F2D62D971C37.JPG" alt="Art" width="300">
 	<img src="assets/images/IMG_5858.jpg" alt="Art" width="300">
 	<img src="assets/images/IMG_5633.jpg" alt="Art" width="300">
 	<img src="assets/images/IMG_5367.jpg" alt="Art" width="300">
