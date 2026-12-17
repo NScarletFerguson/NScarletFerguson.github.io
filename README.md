@@ -90,6 +90,10 @@ And this is a makeshift Character Sheet I made from combining the official 3.5e 
 	<img src="assets/images/IMG_6707.jpg" alt="Art" width="300">
 	<img src="assets/images/IMG_6750.jpg" alt="Art" width="300">
 	<img src="assets/images/IMG_0161.jpg" alt="Art" width="300">
+	<img src="assets/images/IMG_1749.jpg" alt="Art" width="300">
+	<img src="assets/images/IMG_1748.jpg" alt="Art" width="300">
+	<img src="assets/images/IMG_5539.jpg" alt="Art" width="300">
+	<img src="assets/images/IMG_1140.jpg" alt="Art" width="300">
 
 ---
 
