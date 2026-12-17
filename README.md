@@ -10,6 +10,9 @@ Work In Progress Demo Level
   <source src="{{ '/assets/video/Recording_Represent_Test_1.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
+
+  In the final game, you will play as either Subject 771-K, Codename: Passion, who wields a shotgun, or Subject 531-D, Codename: Patience, who wields a sniper rifle. Both are experimental super soldiers attempting to escape from the government facility that made them.
+
 Example code snippet
 ```
 # Shoot Gun

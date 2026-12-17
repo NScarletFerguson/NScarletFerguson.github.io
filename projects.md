@@ -69,23 +69,6 @@
     Your browser does not support the video tag.
   </video>
   
-  Example code snippet for the Player firing their gun
-  ```
-  # Shoot Gun
-		if Input.is_action_just_pressed("ui_click") and gunCD < 0:
-			var fire = gun.global_rotation
-			# Recoil
-			velocity.x += gunPow * cos(fire)
-			velocity.y += gunPow * sin(fire)
-			# Set Cooldown timer
-			gunCD = fireRate
-			var bull = bullet.instantiate()
-			get_parent().add_child(bull)
-			# Bullet Pathing
-			bull.position.x = position.x + 100*cos(fire)
-			bull.position.y = position.y + 100*sin(fire)
-			bull.global_rotation = $Gun/Marker2D.global_rotation
-			bull.aim = fire
-			bull.team = team
-```
+  In the final game, you will play as either Subject 771-K, Codename: Passion, who wields a shotgun, or Subject 531-D, Codename: Patience, who wields a sniper rifle. Both are experimental super soldiers attempting to escape from the government facility that made them.
+  
 </details>
