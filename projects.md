@@ -87,23 +87,25 @@
 			bull.global_rotation = $Gun/Marker2D.global_rotation
 			bull.aim = fire
 			bull.team = team
-```
-Example snippet of Enemy checking if the Player is within line of sight
-```
-func sightCheck():
-	if plerRan:
-		var space = get_world_2d().direct_space_state
-		var parms = PhysicsRayQueryParameters2D.new()
-		parms.from = global_position
-		parms.to = pler.global_position
-		parms.exclude = [self]
-		var check = space.intersect_ray(parms)
-		if check:
-			if check.collider.name == "Player":
-				seePler = true
-				print("See Player: ", seePler)
-			else:
-				seePler = false
-				print("See Player: ", seePler)
+	```
+
+	Example snippet of Enemy checking if the Player is within line of sight
+	
+	```
+	func sightCheck():
+		if plerRan:
+			var space = get_world_2d().direct_space_state
+			var parms = PhysicsRayQueryParameters2D.new()
+			parms.from = global_position
+			parms.to = pler.global_position
+			parms.exclude = [self]
+			var check = space.intersect_ray(parms)
+			if check:
+				if check.collider.name == "Player":
+					seePler = true
+					print("See Player: ", seePler)
+				else:
+					seePler = false
+					print("See Player: ", seePler)
   ```
 </details>
